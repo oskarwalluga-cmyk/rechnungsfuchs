@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+.DS_Store
+*.log
+.env*
+src-tauri/target
+src-tauri/gen
+.vscode/*
+!.vscode/extensions.json
+*.local
+
+# Local harness/preview config
+.claude/

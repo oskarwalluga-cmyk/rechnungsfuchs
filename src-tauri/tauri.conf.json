@@ -1,0 +1,39 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Rechnungsfuchs",
+  "version": "0.1.0",
+  "identifier": "com.oskarwalluga.rechnungsfuchs",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:5173",
+    "beforeBuildCommand": "npm run build",
+    "beforeDevCommand": "npm run dev"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Rechnungsfuchs — Rechnungen & E-Rechnungen",
+        "width": 1100,
+        "height": 800,
+        "minWidth": 720,
+        "minHeight": 560,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/icon.png",
+      "icons/icon.ico",
+      "icons/icon.icns"
+    ],
+    "category": "Business",
+    "shortDescription": "Rechnungen & E-Rechnungen lokal erstellen",
+    "longDescription": "Rechnungsfuchs erstellt Rechnungen, Angebote und gesetzeskonforme E-Rechnungen (ZUGFeRD/XRechnung) — komplett lokal und DSGVO-sicher, ohne Cloud und ohne Konto."
+  }
+}
